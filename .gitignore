@@ -1,0 +1,9 @@
+target/
+node_modules/
+.anchor/
+test-ledger/
+*.keypair.json
+.DS_Store
+.vercel/
+.env*
+!.env.example

@@ -1,0 +1,17 @@
+[toolchain]
+anchor_version = "1.2.2"
+package_manager = "npm"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+batch_auction = "9mhtVfX7pJjgzdW7AUyw95kySVxuqfCE8eLvNKoVC1jj"
+
+[programs.localnet]
+batch_auction = "9mhtVfX7pJjgzdW7AUyw95kySVxuqfCE8eLvNKoVC1jj"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
