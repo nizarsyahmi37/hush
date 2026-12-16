@@ -1,0 +1,44 @@
+{
+  "name": "hush",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "idl": "cp ../target/idl/batch_auction.json src/lib/idl/ && cp ../target/types/batch_auction.ts src/lib/idl/",
+    "e2e:devnet": "tsx scripts/devnet-e2e.ts",
+    "demo:setup": "tsx scripts/setup-demo.ts",
+    "demo:bot": "tsx scripts/maker-bot.ts",
+    "demo:status": "tsx scripts/demo-status.ts",
+    "demo:visitor": "tsx scripts/demo-visitor.ts",
+    "demo:peek": "tsx scripts/demo-peek.ts",
+    "demo:add-market": "tsx scripts/setup-market.ts",
+    "demo:activity": "tsx scripts/setup-activity.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "0.32.1",
+    "@magicblock-labs/ephemeral-rollups-sdk": "0.20.2",
+    "@magicblock-labs/gum-sdk": "^3.0.10",
+    "@solana/spl-token": "0.4.15",
+    "@solana/wallet-adapter-base": "0.9.28",
+    "@solana/wallet-adapter-react": "0.15.40",
+    "@solana/wallet-adapter-react-ui": "0.9.40",
+    "@solana/web3.js": "1.99.0",
+    "@supabase/supabase-js": "2.121.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tweetnacl": "1.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

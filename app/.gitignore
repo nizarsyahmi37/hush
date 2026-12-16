@@ -1,0 +1,7 @@
+.vercel
+.env*
+!.env.example
+.demo/
+.next/
+next-env.d.ts
+*.tsbuildinfo
